@@ -1,0 +1,30 @@
+13:59:23.194 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+13:59:23.481 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:20)oggger - click on account page
+10:36:31.379 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+10:36:35.475 [main] ERROR testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:37)oggger - Test case failed
+11:18:57.474 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+11:19:01.602 [main] ERROR testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:37)oggger - Test case failed
+11:20:28.155 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+11:20:32.199 [main] ERROR testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:37)oggger - Test case failed
+11:39:52.654 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+11:39:56.760 [main] ERROR testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:37)oggger - Test case failed
+11:40:20.691 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+11:40:24.790 [main] ERROR testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:37)oggger - Test case failed
+11:40:57.215 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+11:40:57.278 [main] ERROR testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:37)oggger - Test case failed
+11:41:13.726 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+11:41:17.833 [main] ERROR testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:37)oggger - Test case failed
+11:42:05.474 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+11:42:05.623 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:20)oggger - click on account page
+11:43:55.007 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+11:43:55.007 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+11:43:55.189 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:20)oggger - click on account page
+11:43:55.207 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:20)oggger - click on account page
+11:44:41.439 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+11:44:41.611 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:20)oggger - click on account page
+11:44:41.745 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+11:44:41.879 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:20)oggger - click on account page
+13:36:16.468 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+13:36:16.621 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:20)oggger - click on account page
+16:05:29.581 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:17)oggger - **** start****
+16:05:29.784 [main] INFO  testCases.TC001_AccountRegistrationTest.AccountRegistrationTest(TC001_AccountRegistrationTest.java:20)oggger - click on account page
